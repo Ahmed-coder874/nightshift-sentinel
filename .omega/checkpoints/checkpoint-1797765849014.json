@@ -1,0 +1,15 @@
+{
+  "checkpointId": "checkpoint-1797765849014.json",
+  "workflowId": "wf-retry-exceeded",
+  "runId": "run-wf-retry-exceeded",
+  "timestamp": "1797765849014",
+  "state": {
+    "stepsCompleted": [],
+    "idempotencyKeys": {},
+    "recoveryPoint": 0
+  },
+  "completedSteps": [],
+  "idempotencyKeys": {},
+  "retryCount": 0,
+  "maxRetries": 3
+}

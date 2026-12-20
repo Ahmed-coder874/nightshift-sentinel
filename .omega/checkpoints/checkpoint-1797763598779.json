@@ -1,0 +1,27 @@
+{
+  "checkpointId": "checkpoint-1797763598779.json",
+  "workflowId": "wf-multi-steps",
+  "runId": "run-wf-multi-steps",
+  "timestamp": "1797763598779",
+  "state": {
+    "stepsCompleted": [
+      "step1",
+      "step2",
+      "step3",
+      "step4",
+      "step5"
+    ],
+    "idempotencyKeys": {},
+    "recoveryPoint": 5
+  },
+  "completedSteps": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "idempotencyKeys": {},
+  "retryCount": 0,
+  "maxRetries": 3
+}

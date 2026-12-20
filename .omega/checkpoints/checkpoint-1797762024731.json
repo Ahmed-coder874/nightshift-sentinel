@@ -1,0 +1,20 @@
+{
+  "checkpointId": "checkpoint-1797762024731.json",
+  "workflowId": "status-failed",
+  "runId": "run-status-failed",
+  "timestamp": "1797762024731",
+  "state": {
+    "stepsCompleted": [
+      "bad"
+    ],
+    "idempotencyKeys": {},
+    "recoveryPoint": 1
+  },
+  "completedSteps": [
+    0
+  ],
+  "idempotencyKeys": {},
+  "retryCount": 0,
+  "maxRetries": 3
+} 3
+}

@@ -1,0 +1,12 @@
+{
+  "recordId": "record-1797762023980-tp44y3",
+  "workflowId": "wf-test-analysis",
+  "runId": "run-wf-test-analysis-1",
+  "agentId": "engineer-agent",
+  "agentName": "Engineer Agent",
+  "step": "check",
+  "status": "completed",
+  "timestamp": "2026-12-20T10:20:23.980Z",
+  "retryCount": 0,
+  "maxRetries": 3
+}

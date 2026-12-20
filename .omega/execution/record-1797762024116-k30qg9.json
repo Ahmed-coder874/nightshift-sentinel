@@ -1,0 +1,12 @@
+{
+  "recordId": "record-1797762024116-k30qg9",
+  "workflowId": "engineer-planning",
+  "runId": "run-1797762024116",
+  "agentId": "engineer-agent",
+  "agentName": "Engineer Agent",
+  "step": "say_hello",
+  "status": "completed",
+  "timestamp": "2026-12-20T10:20:24.116Z",
+  "retryCount": 0,
+  "maxRetries": 3
+}

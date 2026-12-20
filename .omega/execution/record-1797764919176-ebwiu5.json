@@ -1,0 +1,12 @@
+{
+  "recordId": "record-1797764919176-ebwiu5",
+  "workflowId": "wf-partial",
+  "runId": "run-wf-partial-1",
+  "agentId": "engineer-agent",
+  "agentName": "Engineer Agent",
+  "step": "step2",
+  "status": "completed",
+  "timestamp": "2026-12-20T11:08:39.176Z",
+  "retryCount": 0,
+  "maxRetries": 3
+}

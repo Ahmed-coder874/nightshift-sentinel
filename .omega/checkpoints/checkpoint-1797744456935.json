@@ -1,0 +1,15 @@
+{
+  "checkpointId": "checkpoint-1797744456935.json",
+  "workflowId": "wf-1797744456933",
+  "runId": "run-1797744456933",
+  "timestamp": "1797744456935",
+  "state": {
+    "status": "initiated",
+    "taskId": "task-1797744456933",
+    "currentAgent": "orchestrator"
+  },
+  "completedSteps": [],
+  "idempotencyKeys": {},
+  "retryCount": 0,
+  "maxRetries": 3
+}

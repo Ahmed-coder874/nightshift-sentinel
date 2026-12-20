@@ -1,0 +1,12 @@
+{
+  "recordId": "record-1797765590062-8jiqj2",
+  "workflowId": "wf-idempotency",
+  "runId": "run-wf-idempotency-0",
+  "agentId": "engineer-agent",
+  "agentName": "Engineer Agent",
+  "step": "step1",
+  "status": "completed",
+  "timestamp": "2026-12-20T11:19:50.062Z",
+  "retryCount": 0,
+  "maxRetries": 3
+}

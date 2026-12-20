@@ -1,0 +1,12 @@
+{
+  "recordId": "record-1797761315624-yb5oiz",
+  "workflowId": "wf-multi-steps",
+  "runId": "run-wf-multi-steps-2",
+  "agentId": "engineer-agent",
+  "agentName": "Engineer Agent",
+  "step": "step3",
+  "status": "completed",
+  "timestamp": "2026-12-20T10:08:35.624Z",
+  "retryCount": 0,
+  "maxRetries": 3
+}

@@ -1,0 +1,17 @@
+{
+  "technical_debt": {
+    "nightshift-sentinel": {
+      "debtRating": "A",
+      "debtRatio": 2.3,
+      "coverage": 87,
+      "topIssues": ["console.log in production", "complex function in utils.js"]
+    }
+  },
+  "alert.quality_gate": {
+    "nightshift-sentinel": {
+      "status": "passed",
+      "conditions": ["new_alerts=0", "new_debt <= 5"],
+      "validity": "valid"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "recordId": "record-1797764919356-63ia45",
+  "workflowId": "wf-log",
+  "runId": "run-wf-log-0",
+  "agentId": "engineer-agent",
+  "agentName": "Engineer Agent",
+  "step": "step1",
+  "status": "completed",
+  "timestamp": "2026-12-20T11:08:39.356Z",
+  "retryCount": 0,
+  "maxRetries": 3
+}

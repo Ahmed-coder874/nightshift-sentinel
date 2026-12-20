@@ -1,0 +1,12 @@
+[
+  {
+    "success": true,
+    "sender": "scout-agent",
+    "receiver": "engineer-agent",
+    "taskId": "test-task-1",
+    "workflowId": "unknown",
+    "checkpointId": "unknown",
+    "idempotencyKey": "unknown",
+    "status": "handoff_accepted"
+  }
+]
