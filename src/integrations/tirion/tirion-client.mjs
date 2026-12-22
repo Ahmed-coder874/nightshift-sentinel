@@ -10,7 +10,8 @@
 
 import * as fs from "fs";
 import * as path from "path";
-import { normalizeTools } from "../../compat-agency.mjs";
+import { execSync } from "child_process";
+import { normalizeTools } from "../../../compat-agency.mjs";
 
 // ---------------------------------------------------------------------------
 // Module configuration
@@ -70,7 +71,7 @@ function createTirionHarness() {
  */
 function isTirionAvailable() {
   try {
-    require("child_process").execSync("tirion --version", { stdio: "pipe" });
+    execSync("tirion --version", { stdio: "pipe" });
     return true;
   } catch {
     return false;
@@ -275,8 +276,11 @@ async function acknowledgeCompletion(deliveryId, summary, evidenceRef) {
  * 3. Claim the delegation (simulates worker)
  * 4. Acknowledge completion (simulates Tirion completing the fix)
  */
-async function runTirionIntegrationWorkflow() {
+async function runTirionIntegrationWorkflow(filePath, repairType) {
   console.log("\n=== Nightshift Sentinel: Tirion Integration Workflow ===\n");
+
+  const targetFile = filePath || "src/auth.js";
+  const repairTypeName = repairType || "null_dereference";
 
   // Check if Tirion is available
   const available = isTirionAvailable();
@@ -299,7 +303,7 @@ async function runTirionIntegrationWorkflow() {
   // 1. Open mailbox session
   console.log("Step 1: Opening mailbox session...");
   const session = await openTirionMailbox(
-    "Fix null dereference in authenticate() function in src/auth.js"
+    `Fix ${repairTypeName} in ${targetFile}`
   );
 
   if (!session) {
@@ -311,7 +315,7 @@ async function runTirionIntegrationWorkflow() {
   console.log("\nStep 2: Sending delegation to Tirion worker...");
   const deliveryId = await delegateToTirion(
     session,
-    "Fix: null dereference in authenticate() - add null check for userService before calling getUser()",
+    `Fix: ${repairTypeName} in ${targetFile} - apply correct handling so the repair type is resolved properly`,
     "work-1"
   );
 
@@ -331,10 +335,7 @@ async function runTirionIntegrationWorkflow() {
 
   // 4. Fix with Tirion CLI (headless mode if unauthenticated)
   console.log("\nStep 4: Running Tirion CLI repair...");
-  const repairResult = await fixWithTirionCLI(
-    "src/auth.js",
-    "null_dereference"
-  );
+  const repairResult = await fixWithTirionCLI(targetFile, repairTypeName);
 
   // 5. Acknowledge completion
   console.log("\nStep 5: Acknowledging completion...");
@@ -400,8 +401,8 @@ async function processTaskWithTirion(task) {
     };
   }
 
-  // Run Tirion integration
-  const tirionResult = await runTirionIntegrationWorkflow();
+  // Run Tirion integration with the task's file path and repair type
+  const tirionResult = await runTirionIntegrationWorkflow(filePath, task.repairType);
 
   // Build result based on Tirion outcome
   if (tirionResult.success && tirionResult.repairResult?.success) {
