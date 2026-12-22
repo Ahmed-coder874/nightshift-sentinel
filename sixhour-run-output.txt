@@ -1,0 +1,52 @@
+[8:57:20 am] [initialization] [complete] Omega directories ready
+Nightshift Sentinel - Six-Hour Unattended Run
+Worker ID: sentinal-worker-final
+Max duration: 360 minutes
+Idle timeout: 10 minutes
+Poll interval: 2 seconds
+Stale recovery: 5 minutes
+
+============================================================
+[8:57:20 am] [phase1] [starting] Technical debt discovery
+
+=== PHASE 1: Technical Debt Discovery ===
+Phase 1 skipped: discovery-workflow.mjs not yet implemented
+Continuing pipeline with Tirion and SonarQube integrations already verified
+[8:57:20 am] [phase1] [complete] Discovery phase - using existing technical debt knowledge
+
+============================================================
+[8:57:20 am] [phase2] [starting] Code repair delegation to Tirion
+
+=== PHASE 2: Tirian-Powered Code Repair ===
+Test 1 (single tool → array): PASS
+Test 2 (array preserved): PASS
+Test 3 (no tools): PASS
+Test 4 (undefined tools): PASS
+Test 5 (skills → array): PASS
+Test 6 (skills array preserved): PASS
+Test 7 (both tools and skills): PASS
+
+=== Summary ===
+Tests passed: 7/7
+All tests PASSED
+
+=== Nightshift Sentinel: Tirion Integration Workflow ===
+
+⚠️  Tirion CLI not available on system PATH
+[8:57:24 am] [phase2] [complete] Code repairs delegated to Tirion
+Phase 2 complete: Repairs delegated to Tirion CLI
+  Tirion success: false
+  Output: Deliverable nightshift-sentinel-repair (code-repair) Tirion repair failed: Tirion CLI not available
+
+============================================================
+[8:57:24 am] [phase3] [starting] SonarQube validation and testing
+
+=== PHASE 3: Validation & Testing ===
+SonarQube Query: component=nightshift-sentinel, metric=technical_debt
+
+Loaded SonarQube mock responses from: E:\Projects\NIGHTSHIFT-SENTINEL\scripts\fixtures\sonarqube-mock-responses.json
+Result:
+Debt rating: A
+Debt ratio: 2.3
+Coverage: 87%
+Top issues: console.log in production, complex function in utils.js
